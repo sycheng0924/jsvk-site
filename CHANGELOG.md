@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.13.0 – 2026-11-30
+- Our apps: added Pay Clock at the end, with its Google Play badge (1.0.0 live on Google Play
+  2026-11-30; App Store to follow). Icon in `img/pay-clock.png`.
+- Home page, Software development: Pay Clock's icon at the end of the row of app icons (nine now,
+  still one row on a phone).
+
 ## v1.12.1 – 2026-11-19
 - Our apps, Taiwan Entry Permit Helper: Google Play badge added (1.0.2 live on Play 2026-11-19,
   Hong Kong and Macao); "coming soon to Google Play" replaced.

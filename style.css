@@ -148,7 +148,7 @@ h2 {
   font-weight: 600;
 }
 /* One row whatever the number of apps: each icon is at most 2.75rem and shrinks evenly when the
-   row is wider than the screen (eight icons on a 320-360 px phone), instead of wrapping. */
+   row is wider than the screen (nine icons on a 320-360 px phone), instead of wrapping. */
 .apps-icons {
   display: grid;
   grid-auto-flow: column;
