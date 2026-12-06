@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.14.0 – 2026-12-06
+- The site moved to its own company domain, https://jsvk.co.uk (registered to JSVK Limited), for Apple's
+  organization enrollment, which needs a website on a domain associated with the company.
+  `https://jsvk.sycheng.com` now redirects here (repo `jsvk-site-old-domain`).
+
 ## v1.13.0 – 2026-11-30
 - Our apps: added Pay Clock at the end, with its Google Play badge (1.0.0 live on Google Play
   2026-11-30; App Store to follow). Icon in `img/pay-clock.png`.
