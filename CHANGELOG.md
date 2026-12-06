@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.14.1 – 2026-12-07
+- Contact email is now jsvk@jsvk.co.uk (the company domain; Cloudflare Email Routing forwards it to
+  the Gmail inbox) on the home page and the privacy page, instead of jsvk.uk@gmail.com. Privacy page
+  "Last updated 7 December 2026".
+
 ## v1.14.0 – 2026-12-06
 - The site moved to its own company domain, https://jsvk.co.uk (registered to JSVK Limited), for Apple's
   organization enrollment, which needs a website on a domain associated with the company.
