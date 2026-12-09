@@ -1,0 +1,76 @@
+# Plan: support and privacy pages on jsvk.co.uk subdomains
+
+**Status:** agreed 2026-12-09, not started. No rush: each app moves with its next store release.
+
+## Why
+
+Every app's support and privacy pages are served from `https://sycheng0924.github.io/<app>-app/`, which shows a
+personal name in store listings. Goal: show only the company domain, e.g. `https://mealtracker.jsvk.co.uk/` and
+`…/privacy.html`. Same rule as "avoid showing sycheng.com" in the global instructions.
+
+## Approach
+
+Keep each app's public pages repo as it is (`<app>-app`, GitHub Pages) and give it a **custom domain**, a
+subdomain of jsvk.co.uk. GitHub then redirects the old `sycheng0924.github.io/<app>-app/` address to the new one, so
+existing store links, in-app links and QR codes keep working. Trip Spending already works this way
+(`trip.sycheng.com`).
+
+Not chosen: moving all pages into `jsvk-site` (`jsvk.co.uk/<app>/`). It merges nine repos into one, and the old
+github.io addresses would need hand-made redirect pages.
+
+## Once only
+
+1. Verify **jsvk.co.uk** in GitHub (account Settings → Pages → Add a domain → TXT record in Cloudflare DNS →
+   Verify). This stops anyone else claiming an unused `*.jsvk.co.uk` on GitHub Pages.
+2. Agree the subdomain names (proposal, to confirm):
+
+   | Pages repo | Subdomain |
+   | --- | --- |
+   | `meal-tracker-app` | `mealtracker.jsvk.co.uk` |
+   | `hsi-trend-app` | `hsitrend.jsvk.co.uk` |
+   | `restaurant-pick-app` | `restaurantpick.jsvk.co.uk` |
+   | `before-you-land-app` | `beforeyouland.jsvk.co.uk` |
+   | `albumatic-app` | `albumatic.jsvk.co.uk` |
+   | `stock-profile-app` | `stocks.jsvk.co.uk` |
+   | `pay-clock-app` | `payclock.jsvk.co.uk` |
+   | `tw-entry-permit-app` | `twpermit.jsvk.co.uk` |
+   | `trip-spending-app` | `trip.jsvk.co.uk`: separate plan, `trip-spending` repo `docs/plans/domain-move.md` |
+
+## Per app, part 1: the address (any time, no release needed, about 10 minutes)
+
+3. Cloudflare → jsvk.co.uk → DNS: add `CNAME <sub>` → `sycheng0924.github.io`, **DNS only** (grey cloud).
+4. Pages repo → Settings → Pages → Custom domain `<sub>.jsvk.co.uk` → Save (GitHub commits a `CNAME` file; pull it).
+   Wait for the certificate, then tick **Enforce HTTPS**.
+5. Check: the new address and `/privacy.html` load over HTTPS, and the old github.io address redirects to them.
+6. `jsvk-site` `apps.html`: change that app's support link to the new address (new site version + CHANGELOG).
+
+## Per app, part 2: published links (with the app's next release)
+
+7. Google Play: Store settings → Store listing contact details → Website; App content → Privacy policy. Effective at
+   once, no review (can go before the release).
+8. App Store: Privacy Policy URL (App Privacy, any time); **Support URL** only with a new version. Marketing URL
+   optional: `https://jsvk.co.uk/apps.html`.
+9. App code: any in-app link to the support or privacy page → new address. Repo `docs/play/listing.md` and
+   `docs/app-store/listing.md` → new addresses.
+10. Global instructions (`~/.claude/CLAUDE.md`, "Store links: one style"): note the app as moved; when all are
+    done, the rule becomes `https://<sub>.jsvk.co.uk/`.
+
+## Risks
+
+- All pages depend on jsvk.co.uk staying registered: keep Cloudflare auto-renew on.
+- A DNS record left pointing at GitHub with no repo claiming it could be taken over; step 1 prevents that. If an
+  app's pages are ever retired, delete its CNAME record too.
+- The github.io address still exists behind the redirect; only the addresses we publish change.
+
+## Progress
+
+| App | Address live (1–6) | Store links (7–10) |
+| --- | --- | --- |
+| Meal Tracker | – | – |
+| HSI Trend | – | – |
+| Restaurant Pick | – | – |
+| Before You Land | – | – |
+| Albumatic | – | – |
+| Stocks: Gain & Loss | – | – |
+| Pay Clock | – | – |
+| Taiwan Entry Permit Helper | – | – |
