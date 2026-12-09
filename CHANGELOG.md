@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.14.2 – 2026-12-09
+- Our apps: Trip Spending is now listed by its new store name, Trip Spending & Bill Splitting (Google Play
+  1.5.0, 2026-12-09; App Store with 1.5.0), with the subtitle "Split costs on trips, dinners and
+  get-togethers". Page description and store badge alt text updated to match.
+
 ## v1.14.1 – 2026-12-07
 - Contact email is now jsvk@jsvk.co.uk (the company domain; Cloudflare Email Routing forwards it to
   the Gmail inbox) on the home page and the privacy page, instead of jsvk.uk@gmail.com. Privacy page
