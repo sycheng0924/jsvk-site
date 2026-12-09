@@ -22,7 +22,7 @@ github.io addresses would need hand-made redirect pages.
 
 1. Verify **jsvk.co.uk** in GitHub (account Settings → Pages → Add a domain → TXT record in Cloudflare DNS →
    Verify). This stops anyone else claiming an unused `*.jsvk.co.uk` on GitHub Pages.
-2. Agree the subdomain names (proposal, to confirm):
+2. Subdomain names (confirmed by the user 2026-12-09):
 
    | Pages repo | Subdomain |
    | --- | --- |
