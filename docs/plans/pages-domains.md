@@ -1,6 +1,6 @@
 # Plan: support and privacy pages on jsvk.co.uk subdomains
 
-**Status:** agreed 2026-12-09, not started. No rush: each app moves with its next store release.
+**Status:** agreed 2026-12-09. Once-only steps 1–2 **done 2026-12-09** (jsvk.co.uk verified in GitHub; names confirmed). No rush: each app moves with its next store release.
 
 ## Why
 
@@ -20,8 +20,9 @@ github.io addresses would need hand-made redirect pages.
 
 ## Once only
 
-1. Verify **jsvk.co.uk** in GitHub (account Settings → Pages → Add a domain → TXT record in Cloudflare DNS →
-   Verify). This stops anyone else claiming an unused `*.jsvk.co.uk` on GitHub Pages.
+1. **Done 2026-12-09.** Verify **jsvk.co.uk** in GitHub (account Settings → Pages → Add a domain → TXT record in Cloudflare DNS →
+   Verify). This stops anyone else claiming an unused `*.jsvk.co.uk` on GitHub Pages. Cloudflare TXT record
+   `_github-pages-challenge-sycheng0924` must stay: GitHub re-checks it.
 2. Subdomain names (confirmed by the user 2026-12-09):
 
    | Pages repo | Subdomain |
