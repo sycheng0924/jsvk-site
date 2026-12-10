@@ -53,9 +53,11 @@ github.io addresses would need hand-made redirect pages.
 
 ## Per app, part 2: published links (with the app's next release)
 
-7. Google Play: Store settings → Store listing contact details → Website; App content → Privacy policy. Effective at
-   once, no review (can go before the release).
-8. App Store: Privacy Policy URL and **Support URL** only with a new version (App Privacy says so; checked 2026-12-10, Before You Land). Marketing URL
+7. Google Play: Store settings → Store listing contact details → Website (publishes at once, no review); App content →
+   Privacy policy (needs **Submit change for review** on Publishing overview, cleared within the hour for Before You
+   Land; send the Play release only after it clears). Both can go before the release.
+8. App Store: Privacy Policy URL and **Support URL** only with a new version (App Privacy says so; checked 2026-12-10, Before You Land). So each app needs a new App Store build for this; a
+   version bump with no other change is enough (Before You Land 1.1.3 (17)). Marketing URL
    optional: `https://jsvk.co.uk/apps.html`.
 9. App code: any in-app link to the support or privacy page → new address. Repo `docs/play/listing.md` and
    `docs/app-store/listing.md` → new addresses.
@@ -76,7 +78,7 @@ github.io addresses would need hand-made redirect pages.
 | Meal Tracker | done 2026-12-10 | – |
 | HSI Trend | done 2026-12-10 | – |
 | Restaurant Pick | done 2026-12-10 | – |
-| Before You Land | done 2026-12-10 | Play done 2026-12-10; App Store with next version (Feb 2027) |
+| Before You Land | done 2026-12-10 | Play links done 2026-12-10; 1.1.3 (17) with the App Store links submitted to both stores 2026-12-10 |
 | Albumatic | done 2026-12-10 | – |
 | Stocks: Gain & Loss | done 2026-12-10 | – |
 | Pay Clock | done 2026-12-10 | – |
