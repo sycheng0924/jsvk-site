@@ -81,7 +81,7 @@ github.io addresses would need hand-made redirect pages.
 | HSI Trend | done 2026-12-10 | – |
 | Restaurant Pick | done 2026-12-10 | – |
 | Before You Land | done 2026-12-10 | Play links done 2026-12-10; 1.1.3 (17) with the App Store links submitted to both stores 2026-12-10 |
-| Albumatic | done 2026-12-10 | – |
+| Albumatic | done 2026-12-10 | Play website done 2026-12-11; 1.0.7 (12) with Play privacy + App Store links submitted to both stores 2026-12-11 (version bump only) |
 | Stocks: Gain & Loss | done 2026-12-10 | – |
 | Pay Clock | done 2026-12-10 | – |
 | Taiwan Entry Permit Helper | done 2026-12-10 | Play website + privacy done 2026-12-11; 1.0.3 (17) submitted to the App Store 2026-12-11, Play release next |
