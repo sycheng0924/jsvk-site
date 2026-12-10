@@ -2,6 +2,12 @@
 
 **Status:** agreed 2026-12-09. **Part 1 (addresses) done for all 8 apps on 2026-12-10**; part 2 (store links, in-app links) goes with each app's next release. Once-only steps 1–2 **done 2026-12-09** (jsvk.co.uk verified in GitHub; names confirmed). No rush: each app moves with its next store release.
 
+> **Trip Spending is excluded from this plan** (agreed 2026-12-10). Its move to `trip.jsvk.co.uk` follows only its
+> own plan, `trip-spending` repo `docs/plans/domain-move.md` (zero-gap version, release 1.5.1). Nothing here applies
+> to it: never set a custom domain on `trip-spending-app` (it keeps `trip.sycheng.com` for good and becomes the
+> frozen old site; the new repo `trip-spending-pages` takes `trip.jsvk.co.uk`), don't add a `trip` DNS record or
+> change Trip Spending's store, in-app or `apps.html` links from this plan, and don't change that plan to fit this one.
+
 ## Why
 
 Every app's support and privacy pages are served from `https://sycheng0924.github.io/<app>-app/`, which shows a
@@ -35,7 +41,7 @@ github.io addresses would need hand-made redirect pages.
    | `stock-profile-app` | `stocks.jsvk.co.uk` |
    | `pay-clock-app` | `payclock.jsvk.co.uk` |
    | `tw-entry-permit-app` | `twpermit.jsvk.co.uk` |
-   | `trip-spending-app` | `trip.jsvk.co.uk`: separate plan, `trip-spending` repo `docs/plans/domain-move.md` |
+   | Trip Spending | **Excluded** (see the note at the top): new repo `trip-spending-pages` on `trip.jsvk.co.uk`; `trip-spending-app` stays on `trip.sycheng.com` |
 
 ## Per app, part 1: the address (any time, no release needed, about 10 minutes)
 
@@ -54,7 +60,7 @@ github.io addresses would need hand-made redirect pages.
 9. App code: any in-app link to the support or privacy page → new address. Repo `docs/play/listing.md` and
    `docs/app-store/listing.md` → new addresses.
 10. Global instructions (`~/.claude/CLAUDE.md`, "Store links: one style"): note the app as moved; when all are
-    done, the rule becomes `https://<sub>.jsvk.co.uk/`.
+    done, the rule becomes `https://<sub>.jsvk.co.uk/`, with Trip Spending still its own exception (its own plan).
 
 ## Risks
 
