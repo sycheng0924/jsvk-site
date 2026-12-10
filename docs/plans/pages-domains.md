@@ -77,7 +77,7 @@ github.io addresses would need hand-made redirect pages.
 
 | App | Address live (1–6) | Store links (7–10) |
 | --- | --- | --- |
-| Meal Tracker | done 2026-12-10 | Play website done 2026-12-11; 1.1.3 (18) (in-app privacy link changed too) with Play privacy + App Store links submitted to both stores 2026-12-11 |
+| Meal Tracker | done 2026-12-10 | Play website done 2026-12-11; 1.1.3 (18) (in-app privacy link changed too) with Play privacy + App Store links submitted to both stores 2026-12-11; live on Play 2026-12-11 (privacy change approved too), App Store pending |
 | HSI Trend | done 2026-12-10 | Play website done 2026-12-11; 1.0.2 (13) with Play privacy + App Store links submitted to both stores 2026-12-11 (version bump only) |
 | Restaurant Pick | done 2026-12-10 | Play website done 2026-12-11; 1.0.3 (22) with Play privacy + App Store links submitted to both stores 2026-12-11 (version bump only) |
 | Before You Land | done 2026-12-10 | Play links done 2026-12-10; 1.1.3 (17) with the App Store links submitted to both stores 2026-12-10 |
