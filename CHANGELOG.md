@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+- Plan `docs/plans/pages-domains.md`: Play privacy policy change and the new release go to review together in one
+  submission (no waiting in between). Taiwan Entry Permit progress noted.
+
 ## v1.14.3 – 2026-12-10
 - Our apps: every app's "Support and privacy" link now uses its own jsvk.co.uk address (mealtracker,
   hsitrend, restaurantpick, beforeyouland, albumatic, stocks, payclock, twpermit .jsvk.co.uk) instead of

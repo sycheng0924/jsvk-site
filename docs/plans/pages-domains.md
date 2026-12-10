@@ -54,8 +54,10 @@ github.io addresses would need hand-made redirect pages.
 ## Per app, part 2: published links (with the app's next release)
 
 7. Google Play: Store settings → Store listing contact details → Website (publishes at once, no review); App content →
-   Privacy policy (needs **Submit change for review** on Publishing overview, cleared within the hour for Before You
-   Land; send the Play release only after it clears). Both can go before the release.
+   Privacy policy (needs review). **Order (agreed 2026-12-11):** Website first (Save and publish), then create the
+   Production release with the new build, then change the Privacy policy, and send both in **one** "Send 2 changes
+   for review" on Publishing overview. No need to wait for the privacy change to clear first (Before You Land and
+   Taiwan Entry Permit did it in two rounds; that wait was only caution: the page is the same, just a new address).
 8. App Store: Privacy Policy URL and **Support URL** only with a new version (App Privacy says so; checked 2026-12-10, Before You Land). So each app needs a new App Store build for this; a
    version bump with no other change is enough (Before You Land 1.1.3 (17)). Marketing URL
    optional: `https://jsvk.co.uk/apps.html`.
@@ -82,4 +84,4 @@ github.io addresses would need hand-made redirect pages.
 | Albumatic | done 2026-12-10 | – |
 | Stocks: Gain & Loss | done 2026-12-10 | – |
 | Pay Clock | done 2026-12-10 | – |
-| Taiwan Entry Permit Helper | done 2026-12-10 | – |
+| Taiwan Entry Permit Helper | done 2026-12-10 | Play website + privacy done 2026-12-11; 1.0.3 (17) submitted to the App Store 2026-12-11, Play release next |
