@@ -83,5 +83,5 @@ github.io addresses would need hand-made redirect pages.
 | Before You Land | done 2026-12-10 | Play links done 2026-12-10; 1.1.3 (17) with the App Store links submitted to both stores 2026-12-10 |
 | Albumatic | done 2026-12-10 | Play website done 2026-12-11; 1.0.7 (12) with Play privacy + App Store links submitted to both stores 2026-12-11 (version bump only); live on Play 2026-12-11, App Store pending |
 | Stocks: Gain & Loss | done 2026-12-10 | Play website done 2026-12-11; 1.1.2 (13) with Play privacy + App Store links submitted to both stores 2026-12-11 (version bump only); live on Play 2026-12-11, App Store pending |
-| Pay Clock | done 2026-12-10 | Play website done 2026-12-11; Android 1.0.2 (16) with Play privacy sent to review 2026-12-11 (version bump only); App Store links with iPhone 1.0.2 (16) after 1.0.0 is approved |
+| Pay Clock | done 2026-12-10 | Play website done 2026-12-11; Android 1.0.2 (16) with Play privacy live on Play 2026-12-11 (version bump only); App Store links with iPhone 1.0.2 (16) after 1.0.0 is approved |
 | Taiwan Entry Permit Helper | done 2026-12-10 | Play website + privacy done 2026-12-11; 1.0.3 (17) live on Play 2026-12-11; App Store in review |
