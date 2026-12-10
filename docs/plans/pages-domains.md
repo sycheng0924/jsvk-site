@@ -1,6 +1,6 @@
 # Plan: support and privacy pages on jsvk.co.uk subdomains
 
-**Status:** agreed 2026-12-09. Once-only steps 1–2 **done 2026-12-09** (jsvk.co.uk verified in GitHub; names confirmed). No rush: each app moves with its next store release.
+**Status:** agreed 2026-12-09. **Part 1 (addresses) done for all 8 apps on 2026-12-10**; part 2 (store links, in-app links) goes with each app's next release. Once-only steps 1–2 **done 2026-12-09** (jsvk.co.uk verified in GitHub; names confirmed). No rush: each app moves with its next store release.
 
 ## Why
 
@@ -67,11 +67,11 @@ github.io addresses would need hand-made redirect pages.
 
 | App | Address live (1–6) | Store links (7–10) |
 | --- | --- | --- |
-| Meal Tracker | – | – |
-| HSI Trend | – | – |
-| Restaurant Pick | – | – |
-| Before You Land | – | – |
-| Albumatic | – | – |
-| Stocks: Gain & Loss | – | – |
-| Pay Clock | – | – |
-| Taiwan Entry Permit Helper | – | – |
+| Meal Tracker | done 2026-12-10 | – |
+| HSI Trend | done 2026-12-10 | – |
+| Restaurant Pick | done 2026-12-10 | – |
+| Before You Land | done 2026-12-10 | – |
+| Albumatic | done 2026-12-10 | – |
+| Stocks: Gain & Loss | done 2026-12-10 | – |
+| Pay Clock | done 2026-12-10 | – |
+| Taiwan Entry Permit Helper | done 2026-12-10 | – |

@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.14.3 – 2026-12-10
+- Our apps: every app's "Support and privacy" link now uses its own jsvk.co.uk address (mealtracker,
+  hsitrend, restaurantpick, beforeyouland, albumatic, stocks, payclock, twpermit .jsvk.co.uk) instead of
+  sycheng0924.github.io. The old addresses redirect. Trip Spending is unchanged (separate domain-move plan).
+- Plan `docs/plans/pages-domains.md`: part 1 (addresses) done for all 8 apps.
+
 ## v1.14.2 – 2026-12-09
 - Our apps: Trip Spending is now listed by its new store name, Trip Spending & Bill Splitting (Google Play
   1.5.0, 2026-12-09; App Store with 1.5.0), with the subtitle "Split costs on trips, dinners and
