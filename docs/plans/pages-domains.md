@@ -1,6 +1,6 @@
 # Plan: support and privacy pages on jsvk.co.uk subdomains
 
-**Status:** agreed 2026-12-09. **Part 1 (addresses) done for all 8 apps on 2026-12-10**; part 2 (store links, in-app links) goes with each app's next release. Once-only steps 1–2 **done 2026-12-09** (jsvk.co.uk verified in GitHub; names confirmed). No rush: each app moves with its next store release.
+**Status (tidied 2026-12-11):** agreed 2026-12-09. Part 1 (addresses) **done for all 8 apps 2026-12-10**. Part 2 (store and in-app links) **done for 6 apps, live on both stores 2026-12-11**. Left: **Restaurant Pick** (1.0.3 (22) waiting for App Store approval; Play done) and **Pay Clock** (iPhone 1.0.2 (16) waits for App Store 1.0.0 approval; Play done). Once those two are live, mark them below and set this status to complete.
 
 > **Trip Spending is excluded from this plan** (agreed 2026-12-10). Its move to `trip.jsvk.co.uk` follows only its
 > own plan, `trip-spending` repo `docs/plans/domain-move.md` (zero-gap version, release 1.5.1). Nothing here applies
@@ -63,8 +63,8 @@ github.io addresses would need hand-made redirect pages.
    optional: `https://jsvk.co.uk/apps.html`.
 9. App code: any in-app link to the support or privacy page → new address. Repo `docs/play/listing.md` and
    `docs/app-store/listing.md` → new addresses.
-10. Global instructions (`~/.claude/CLAUDE.md`, "Store links: one style"): note the app as moved; when all are
-    done, the rule becomes `https://<sub>.jsvk.co.uk/`, with Trip Spending still its own exception (its own plan).
+10. Global instructions (`~/.claude/CLAUDE.md`, "Store links: one style"): **done 2026-12-11**, the rule is now
+    `https://<sub>.jsvk.co.uk/` (new apps start there), with Trip Spending still its own exception (its own plan).
 
 ## Risks
 
@@ -79,9 +79,9 @@ github.io addresses would need hand-made redirect pages.
 | --- | --- | --- |
 | Meal Tracker | done 2026-12-10 | **Done 2026-12-11**: Play website 2026-12-11; 1.1.3 (18) (in-app privacy link changed too) with Play privacy + App Store links live on both stores (Play 2026-12-11, App Store approved 2026-12-11) |
 | HSI Trend | done 2026-12-10 | **Done 2026-12-11**: Play website 2026-12-11; 1.0.2 (13) (version bump only) with Play privacy + App Store links live on both stores (Play 2026-12-11, App Store approved 2026-12-11) |
-| Restaurant Pick | done 2026-12-10 | Play website done 2026-12-11; 1.0.3 (22) with Play privacy + App Store links submitted to both stores 2026-12-11 (version bump only); live on Play 2026-12-11 (privacy change approved too), App Store pending |
+| Restaurant Pick | done 2026-12-10 | **Left: App Store approval.** Play website done 2026-12-11; 1.0.3 (22) with Play privacy + App Store links submitted to both stores 2026-12-11 (version bump only); live on Play 2026-12-11 (privacy change approved too), App Store pending |
 | Before You Land | done 2026-12-10 | **Done 2026-12-11**: Play links 2026-12-10; 1.1.3 (17) with the App Store links live on both stores (Play 2026-12-11, App Store approved 2026-12-11) |
-| Albumatic | done 2026-12-10 | Play website done 2026-12-11; 1.0.7 (12) with Play privacy + App Store links submitted to both stores 2026-12-11 (version bump only); live on both stores 2026-12-11 (App Store approved 2026-12-11) |
+| Albumatic | done 2026-12-10 | **Done 2026-12-11**: Play website 2026-12-11; 1.0.7 (12) (version bump only) with Play privacy + App Store links live on both stores (Play 2026-12-11, App Store approved 2026-12-11) |
 | Stocks: Gain & Loss | done 2026-12-10 | **Done 2026-12-11**: Play website 2026-12-11; 1.1.2 (13) (version bump only) with Play privacy + App Store links live on both stores (Play 2026-12-11, App Store approved 2026-12-11) |
-| Pay Clock | done 2026-12-10 | Play website done 2026-12-11; Android 1.0.2 (16) with Play privacy live on Play 2026-12-11 (version bump only); App Store links with iPhone 1.0.2 (16) after 1.0.0 is approved |
-| Taiwan Entry Permit Helper | done 2026-12-10 | Play website + privacy done 2026-12-11; done with 1.0.3 (17) (live on both stores 2026-12-11) |
+| Pay Clock | done 2026-12-10 | **Left: iPhone 1.0.2 (16).** Play website done 2026-12-11; Android 1.0.2 (16) with Play privacy live on Play 2026-12-11 (version bump only); App Store links with iPhone 1.0.2 (16) after 1.0.0 is approved |
+| Taiwan Entry Permit Helper | done 2026-12-10 | **Done 2026-12-11**: Play website + privacy 2026-12-11; 1.0.3 (17) with the App Store links live on both stores 2026-12-11 |

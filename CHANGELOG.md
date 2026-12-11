@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+- Plan `docs/plans/pages-domains.md` tidied: status line shows 6 of 8 apps done; only Restaurant Pick (App Store
+  approval) and Pay Clock (iPhone 1.0.2) left. Store-link rule in the global instructions updated (step 10).
+
 ## v1.14.4 – 2026-12-11
 - Our apps: Trip Spending's "Support and privacy" link now goes to https://trip.jsvk.co.uk/ (its own domain-move
   plan, done with 1.5.1, live on both stores 2026-12-11).
