@@ -3,6 +3,7 @@
 ## Unreleased
 - Plan `docs/plans/pages-domains.md`: Play privacy policy change and the new release go to review together in one
   submission (no waiting in between). Taiwan Entry Permit progress noted.
+- Plan: Before You Land store links done (1.1.3 (17) approved on the App Store 2026-12-11), the first app finished.
 
 ## v1.14.3 – 2026-12-10
 - Our apps: every app's "Support and privacy" link now uses its own jsvk.co.uk address (mealtracker,

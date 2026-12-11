@@ -80,7 +80,7 @@ github.io addresses would need hand-made redirect pages.
 | Meal Tracker | done 2026-12-10 | Play website done 2026-12-11; 1.1.3 (18) (in-app privacy link changed too) with Play privacy + App Store links submitted to both stores 2026-12-11; live on Play 2026-12-11 (privacy change approved too), App Store pending |
 | HSI Trend | done 2026-12-10 | Play website done 2026-12-11; 1.0.2 (13) with Play privacy + App Store links submitted to both stores 2026-12-11 (version bump only) |
 | Restaurant Pick | done 2026-12-10 | Play website done 2026-12-11; 1.0.3 (22) with Play privacy + App Store links submitted to both stores 2026-12-11 (version bump only) |
-| Before You Land | done 2026-12-10 | Play links done 2026-12-10; 1.1.3 (17) with the App Store links submitted to both stores 2026-12-10 |
+| Before You Land | done 2026-12-10 | **Done 2026-12-11**: Play links 2026-12-10; 1.1.3 (17) with the App Store links live on both stores (Play 2026-12-11, App Store approved 2026-12-11) |
 | Albumatic | done 2026-12-10 | Play website done 2026-12-11; 1.0.7 (12) with Play privacy + App Store links submitted to both stores 2026-12-11 (version bump only); live on Play 2026-12-11, App Store pending |
 | Stocks: Gain & Loss | done 2026-12-10 | Play website done 2026-12-11; 1.1.2 (13) with Play privacy + App Store links submitted to both stores 2026-12-11 (version bump only); live on Play 2026-12-11, App Store pending |
 | Pay Clock | done 2026-12-10 | Play website done 2026-12-11; Android 1.0.2 (16) with Play privacy live on Play 2026-12-11 (version bump only); App Store links with iPhone 1.0.2 (16) after 1.0.0 is approved |
