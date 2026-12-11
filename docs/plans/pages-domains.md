@@ -41,7 +41,7 @@ github.io addresses would need hand-made redirect pages.
    | `stock-profile-app` | `stocks.jsvk.co.uk` |
    | `pay-clock-app` | `payclock.jsvk.co.uk` |
    | `tw-entry-permit-app` | `twpermit.jsvk.co.uk` |
-   | Trip Spending | **Excluded** (see the note at the top): new repo `trip-spending-pages` on `trip.jsvk.co.uk`; `trip-spending-app` stays on `trip.sycheng.com` |
+   | Trip Spending | **Excluded** (see the note at the top): new repo `trip-spending-pages` on `trip.jsvk.co.uk`; `trip-spending-app` stays on `trip.sycheng.com`. **Done by its own plan** with 1.5.1 (36), live on both stores 2026-12-11 |
 
 ## Per app, part 1: the address (any time, no release needed, about 10 minutes)
 

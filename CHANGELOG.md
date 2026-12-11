@@ -1,6 +1,9 @@
 # Changelog
 
-## Unreleased
+## v1.14.4 – 2026-12-11
+- Our apps: Trip Spending's "Support and privacy" link now goes to https://trip.jsvk.co.uk/ (its own domain-move
+  plan, done with 1.5.1, live on both stores 2026-12-11).
+- Plan `docs/plans/pages-domains.md`: Trip Spending row notes the move is done.
 - Plan `docs/plans/pages-domains.md`: Play privacy policy change and the new release go to review together in one
   submission (no waiting in between). Taiwan Entry Permit progress noted.
 - Plan: Before You Land store links done (1.1.3 (17) approved on the App Store 2026-12-11), the first app finished.
