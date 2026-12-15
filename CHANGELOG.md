@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- Our apps: Trip Spending's description now says it can split by exact amount too (1.7.0).
 - Plan `docs/plans/pages-domains.md` tidied: status line shows 6 of 8 apps done; only Restaurant Pick (App Store
   approval) and Pay Clock (iPhone 1.0.2) left. Store-link rule in the global instructions updated (step 10).
 
