@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.15.0 – 2026-12-25
+- Our apps: added Albumatic: People & Pets after Albumatic, with its Google Play badge (1.0.0 live on Google Play
+  2026-12-25; App Store to follow). Icon in `img/people-pets.png`.
+- Home page, Software development: its icon after Albumatic's in the row of app icons (ten now, still one row).
+
 ## v1.14.5 – 2026-12-15
 - Our apps: Trip Spending's description now says it can split by exact amount too (1.7.0).
 - Plan `docs/plans/pages-domains.md` tidied: status line shows 6 of 8 apps done; only Restaurant Pick (App Store
