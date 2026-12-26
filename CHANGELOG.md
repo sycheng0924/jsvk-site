@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.15.1 – 2026-12-27
+- Our apps: App Store badge for Albumatic: People & Pets (1.0.2 approved and live on the App Store 2026-12-27).
+
 ## v1.15.0 – 2026-12-25
 - Our apps: added Albumatic: People & Pets after Albumatic, with its Google Play badge (1.0.0 live on Google Play
   2026-12-25; App Store to follow). Icon in `img/people-pets.png`.
