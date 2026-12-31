@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.15.2 – 2026-12-31
+- The website no longer publishes the README and changelog (`_config.yml`). Internal planning notes moved out of this repo.
+
 ## v1.15.1 – 2026-12-27
 - Our apps: App Store badge for Albumatic: People & Pets (1.0.2 approved and live on the App Store 2026-12-27).
 
@@ -34,7 +37,7 @@
 
 ## v1.14.1 – 2026-12-07
 - Contact email is now jsvk@jsvk.co.uk (the company domain; Cloudflare Email Routing forwards it to
-  the Gmail inbox) on the home page and the privacy page, instead of jsvk.uk@gmail.com. Privacy page
+  the Gmail inbox) on the home page and the privacy page, instead of the Gmail address. Privacy page
   "Last updated 7 December 2026".
 
 ## v1.14.0 – 2026-12-06
@@ -216,4 +219,4 @@
 
 ## v1.0.0 – 2026-10-27
 - First version of the JSVK Limited website: home page (serviced accommodation, software development,
-  contact by jsvk.uk@gmail.com, company details) and privacy page. Hosted on GitHub Pages at jsvk.sycheng.com.
+  contact by email, company details) and privacy page. Hosted on GitHub Pages at jsvk.sycheng.com.

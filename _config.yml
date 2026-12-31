@@ -1,0 +1,5 @@
+# Files GitHub Pages must not publish on the website.
+exclude:
+  - README.md
+  - CHANGELOG.md
+  - docs
